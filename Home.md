@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/818931116055592962/1337051922758238218/wise-doctor-v0-yh2j80hxja4e1.png?ex=67a60a23&is=67a4b8a3&hm=d83eaaec79931f9bcb767ef1265c5d031b043eae6e54383b8b82106c0b7c948a&=&format=webp&quality=lossless&width=518&height=663)Welcome to 
+![](https://media.discordapp.net/attachments/818931116055592962/1337051922758238218/wise-doctor-v0-yh2j80hxja4e1.png?ex=67a60a23&is=67a4b8a3&hm=d83eaaec79931f9bcb767ef1265c5d031b043eae6e54383b8b82106c0b7c948a&=&format=webp&quality=lossless&width=518&height=663)
